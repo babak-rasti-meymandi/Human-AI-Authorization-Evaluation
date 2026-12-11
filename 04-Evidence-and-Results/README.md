@@ -1,6 +1,6 @@
 # Evidence and Results Register
 
-**Status:** Initial register guidance; no evaluation results recorded.
+**Status:** Initial register guidance; no human-review evaluation results have been collected.
 
 ## Purpose
 
@@ -46,4 +46,4 @@ Each reviewer record should identify:
 
 ## Initial status
 
-No formal evaluation has been conducted and no empirical findings are claimed. Populate this directory only when the relevant artifacts or results have actually been created and reviewed.
+No formal human-review evaluation has been conducted, and no human-review findings are claimed. Investigator-side documentary coding and local technical test results are recorded in their respective project documents; they are not human-review results. Populate this directory only when the relevant artifacts or results have actually been created and reviewed.
