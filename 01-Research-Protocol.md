@@ -158,7 +158,7 @@ Do not claim certification, legal compliance, universal validity, or superiority
 
 ## 12. Protocol status and prerequisites
 
-This document is version 0.4.1-draft and is not frozen or preregistered. Phase 1 is active and limited to synthetic evidence-packet construction, documentary sufficiency, traceability, and investigator-side reconstruction. No human reviewer has been recruited or provided assistance, and no human assessment or formal data collection has begun.
+This document is version 0.4.2-draft and is not frozen or preregistered. Phase 1 is active and limited to synthetic evidence-packet construction, documentary sufficiency, traceability, and investigator-side reconstruction. No human reviewer has been recruited or provided assistance, and no human assessment or formal data collection has begun.
 
 Public S01 is not eligible as a blinded confirmatory human-review scenario. No non-public scenario is represented in this public protocol as frozen, ready, or authorized for reviewer use. Any such material must undergo a separate access-control and readiness review before recruitment.
 
