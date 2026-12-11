@@ -22,7 +22,7 @@ This manifest records repository artifacts and Git blob SHAs inspected for the s
 
 - `08-Reviewer-Packets/investigator-key.md` — investigator-only.
 - `06-Code-Sample/tests/test_boundary.c` — investigator-side boundary test; not in the default packet.
-- `06-Code-Sample/RESULTS.md` — excluded pending F5 source/result version linkage.
+- `06-Code-Sample/RESULTS.md` — excluded because the historical 2026-10-24 canonical run has no source blob SHAs. The separate 2026-11-02 packet-local investigator run, with exact source/result linkage, is documented in `17-Phase-1-Test-Reproducibility-Record.md`.
 - `08-Reviewer-Packets/condition-A-conventional.md` and `condition-B-structured.md` — draft Phase 2 instructions.
 - Reviewer assignment details and responses — none exist; no reviewer has been recruited or assigned.
 
