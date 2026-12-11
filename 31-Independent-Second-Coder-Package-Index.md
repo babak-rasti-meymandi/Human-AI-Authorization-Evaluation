@@ -3,7 +3,7 @@
 **Version:** 1.0  
 **Prepared:** 2026-11-02  
 **Status:** Prepared for external invitation; not yet reviewed by an independent coder  
-**Project:** BAES Pilot Evaluation — Phase 1 documentary coding verification
+**Project:** Evaluating Human Authorization and Semantic Deviation in AI-Assisted Engineering — Phase 1 independent documentary coding verification
 
 ## Purpose
 
