@@ -158,7 +158,7 @@ This audit does not establish real AI participation; real human review, approval
 
 ## 7. Phase boundary
 
-Phase 1 remains investigator-side documentary work. Correct the P1 gaps and then complete the reconstruction audit. Phase 2 remains the direct planned successor, deferred until suitable human participation, held-out materials, access controls, and study-integrity arrangements are available.
+At the time of this initial audit (2026-11-02), the P1 gaps listed above were still being tracked. The P1 corrections were subsequently completed and are documented in Sections 9–12. The investigator-side historical C1–C20 coding, framework mapping, cross-axis review, and calibration follow-up are recorded in Sections 13–27 and the associated documents 18–27. The current Phase 1 investigator-side documentary record is therefore recorded; this is not independent validation. Phase 2 remains deferred until suitable human participation, held-out materials, access controls, and study-integrity arrangements are available.
 
 No human recruitment, reviewer assignment, reviewer response, or performance analysis is authorized or implied.
 
@@ -186,7 +186,9 @@ The snapshot supports traceability to repository contents inspected on the audit
 
 ---
 
-**Audit status:** Initial findings recorded; corrective work remains open. No BAES normative repository or private HDA-01 material was changed.
+**Initial audit status (2026-11-02):** Initial findings recorded; corrective work remained open at that point. No BAES normative repository or private HDA-01 material was changed.
+
+**Subsequent status:** The P1 corrections are documented in Sections 9–12. The investigator-side coding and comparative calibration follow-up are documented in Sections 13–27. Independent second-coder verification and human review remain outstanding.
 
 
 ## 9. Post-audit correction — P1 common header filename (2026-11-02)
@@ -259,7 +261,7 @@ The following manifests were created:
 
 Each manifest records exact repository paths, Git blob SHAs, and inclusion/exclusion status. The six common technical artifacts have matching paths and blob SHAs in both variants. S01-A includes DEC-K, AUTH-BASIS-01, and H1-A1; S01-B includes only its DEC-M decision record as variant-specific decision evidence.
 
-The investigator-only key, boundary-test source, local RESULTS record, draft Phase 2 condition instructions, and hypothetical reviewer assignment/response data are explicitly excluded. The exclusion of RESULTS.md is deliberate pending F5 source/result linkage.
+The investigator-only key, boundary-test source, local RESULTS record, draft Phase 2 condition instructions, and hypothetical reviewer assignment/response data are explicitly excluded. The historical canonical `06-Code-Sample/RESULTS.md` is excluded because its 2026-10-24 run has no source blob SHAs. F5 source/result linkage was subsequently established for the separate 2026-11-02 packet-local investigator run, as documented in Section 12 and `17-Phase-1-Test-Reproducibility-Record.md`.
 
 **S01-B record limitation preserved:** the supplied DEC-M records PR approval only. It supplies no stable PR identifier, approver identity, or timestamp. No such details were invented. PR approval is not treated as specific authorization for the semantic change; equally, the packet does not establish that separate authorization was absent outside it. This is a documentary limitation, not a claim about events beyond the supplied scenario record.
 
@@ -467,7 +469,7 @@ The separate mapping record is `22-Historical-C1-C20-Framework-Text-Coverage-NIS
 
 ### Axis A findings
 
-- **NIST AI RMF 1.0:** initial ratings are T1/T2 for criteria with related text coverage, T0 for C7 (the proposed-versus-executed action distinction was not identified in the reviewed Core), and no T3 ratings. The mapping identifies relevant Core references but does not treat broad organizational/system-level outcomes as explicit task-level authorization requirements.
+- **NIST AI RMF 1.0:** the initial mapping assigned T0 to C7 because the proposed-versus-executed action distinction was not identified in the reviewed Core. **That initial C7=T0 judgment was superseded by the later adversarial calibration recorded in document 27; the current investigator-side rating is C7=T1.** The mapping identifies relevant Core references but does not treat broad organizational/system-level outcomes as explicit task-level authorization requirements.
 - **ISO/IEC 42001:2023:** all C1–C20 remain UL. The examined official public records establish publication identity and organizational AIMS scope but do not provide sufficient final-edition clause text for criterion-level coding. UL is not T0 and is not evidence that the standard lacks the concepts.
 
 ### Separation of axes
@@ -564,7 +566,7 @@ The expanded comparison is recorded in `22-Historical-C1-C20-Framework-Text-Cove
 
 ### BAES public-text findings
 
-- T3 was assigned to C3 (Delegated Authority), C4 (Authority Scope), C11 (Human Decision), and C18 (Traceability), because the public introduction provides explicit definitions and minimum distinguishing conditions closely matching the central concept of each criterion.
+- The initial mapping assigned T3 to C3 (Delegated Authority), C4 (Authority Scope), C11 (Human Decision), and C18 (Traceability), because the public introduction appeared to provide explicit definitions and minimum distinguishing conditions closely matching each criterion. **The C18=T3 judgment was subsequently revised to C18=T2 in Section 25; only C3, C4, and C11 retain T3.**
 - T2 was assigned to most remaining criteria where the public text defines related concepts and boundaries but does not prescribe the full event-level record, metadata, or operational procedure asked by the criterion.
 - C10 (Human Review) received T1 because reviewability is a proposed evaluation dimension and human review is discussed, but a specific review-record requirement is not defined.
 - These T-levels describe public-text coverage only. They do not establish that BAES concepts are implemented, validated, empirically effective, or sufficient in a real system.
@@ -590,8 +592,8 @@ The report is `24-Phase-1-Interim-Comparative-Synthesis.md`. It consolidates the
 
 ### Three-source position
 
-- **BAES:** public text contains explicit conceptual definitions/minimum distinguishing conditions mapped T3 for C3, C4, C11, and C18; most other criteria are T2 and C10 is T1. This is text coverage, not implementation or validation.
-- **NIST AI RMF 1.0:** the reviewed Core has related governance, scope, oversight, documentation, evaluation, and lifecycle coverage; no T3 was assigned, and C7 is T0 within the reviewed Core only.
+- **BAES:** the initial synthesis reported T3 for C3, C4, C11, and C18; **the C18=T3 judgment was superseded by the Section 25 calibration, which revised C18 to T2. Current T3 ratings are limited to C3, C4, and C11.** Most other criteria were mapped T2 and C10 T1. This is text coverage, not implementation or validation.
+- **NIST AI RMF 1.0:** the initial synthesis recorded related governance, scope, oversight, documentation, evaluation, and lifecycle coverage, no T3 ratings, and C7=T0 within the reviewed Core. **The C7=T0 judgment was superseded by document 27; the current investigator-side rating is C7=T1.**
 - **ISO/IEC 42001:2023:** all historical criteria remain UL at clause level; no negative coverage conclusion is drawn.
 
 ### S01 position
@@ -623,7 +625,7 @@ Recovered Historical C1–C20 are evaluation questions focused on human intent, 
 - **NIST:** examined NIST AI RMF 1.0 public Core; no inference is made about every NIST publication, Playbook resource, profile, or implementation guide.
 - **ISO/IEC 42001:2023:** insufficient authorized final-edition clause text is available for criterion-level coding; all C1–C20 remain UL, not T0.
 
-The review also records that BAES T3 for C3, C4, C11, and C18 means explicit public conceptual coverage closely corresponding to those criteria. It does not establish implementation, validation, operational completeness, novelty, added value, or superiority.
+The initial review recorded BAES T3 for C3, C4, C11, and C18. **The C18=T3 component was superseded by the later Section 25 calibration (C18=T2); current T3 applies only to C3, C4, and C11.** These ratings describe public conceptual coverage and do not establish implementation, validation, operational completeness, novelty, added value, or superiority.
 
 ### Researcher’s interim milestone
 
@@ -667,7 +669,7 @@ However, recovered historical C18 asks whether records can be linked into a **co
 - BAES T3 now applies to C3, C4, and C11.
 - BAES C18 is T2.
 - No other BAES T-level was changed in this challenge review.
-- NIST C7 remains T0 within the reviewed AI RMF 1.0 Core only; no claim is made about all NIST resources.
+- The earlier NIST C7=T0 assessment was superseded by the follow-up calibration in document 27; the current investigator-side rating is C7=T1 within the reviewed AI RMF 1.0 Core. No claim is made about all NIST resources.
 - No Axis B R-level, historical criterion wording, or Axis C ambiguity rating was changed.
 - The Axis A source mapping and interim synthesis were updated; the detailed coding of S01 event evidence was not changed.
 
