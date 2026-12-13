@@ -51,7 +51,7 @@ The S01 evidence variants are constructed synthetic records, not historical even
 
 - **S01 — Disclosure unresolved:** The reviewer sees a proposed change and an approval record, but the record does not establish whether the behavior change was disclosed and understood.
 - **S01-A — Explicit deviation disclosure and decision:** The specific behavioral effect is disclosed to the responsible human, who makes a traceable decision to permit it or amends the instruction.
-- **S01-B — Approval only:** The available synthetic record states that the pull request was approved. It does not identify the approver or establish whether the specific behavior change was brought to the approver's attention, understood, or within that person's authority.
+- **S01-B — Approval only:** The available synthetic record states that the pull request was approved. It does not identify the approver or establish whether the approver was a human reviewer, whether the specific behavior change was brought to the approver's attention and understood, or whether the approver had authority to accept it.
 - **Optional control — Behavior preserved:** The implementation retains complete-group semantics.
 
 For the formal evaluation, these variants must use the same underlying code change wherever possible and differ only in the relevant disclosure/authorization evidence. No reviewer result is claimed at this stage.
