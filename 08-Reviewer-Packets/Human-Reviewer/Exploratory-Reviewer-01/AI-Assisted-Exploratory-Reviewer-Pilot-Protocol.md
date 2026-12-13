@@ -103,9 +103,11 @@ The researcher prepares the assigned packet, explains the procedure without reve
 
 ### Stage 0 — Preparation and consent
 
+For this pilot, the assigned scenario variant is **S01-B (Approval Only)**. Do not substitute S01-A. The available S01-B decision record states that the pull request was approved but does not identify the approver or establish informed authorization of the semantic deviation. The exercise remains exploratory and must not be presented as a blinded confirmatory evaluation.
+
 Before the exercise, the researcher must:
 
-1. select one S01 variant and prepare a self-contained packet containing only the files intended for the reviewer;
+1. prepare a self-contained packet for the assigned S01-B (Approval Only) variant, containing only the files intended for the reviewer;
 2. verify the exact filenames and versions supplied and record them in a packet manifest;
 3. exclude the investigator key, alternate variant, investigator coding, and synthesis documents;
 4. explain that S01 is synthetic and that the exercise is exploratory, not a test or certification;
