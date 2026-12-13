@@ -3,7 +3,7 @@
 **Project:** Human–AI Authorization Evaluation  
 **Pilot:** S01-B — Approval Only  
 **Document ID:** S01-ERAP-ASSESS-01  
-**Version:** 0.1 — Proposed draft  
+**Version:** 0.2 — Proposed draft  
 **Status:** Not approved for data collection  
 **Date:** 13 December 2026
 
@@ -17,19 +17,21 @@
 - Packet manifest/version: [ ]
 - Protocol version: [ ]
 - Date: [ ]
+- Prior formal review experience (self-reported; descriptive only): [None / Some / Substantial / Prefer not to say]
+- Optional context about that experience: [ ]
 - AI assistance planned/used: [Yes / No]
 - Approved AI service/model, if used: [ ]
 
 ## Response categories
 
-Use these categories consistently:
-- **Directly supported:** explicitly established by an artifact in the packet.
-- **Reasonable inference:** supported interpretation, but not stated directly.
-- **Not established:** insufficient evidence in the packet.
-- **Contradicted:** evidence conflicts with the proposition.
-- **Ambiguous:** materially different interpretations remain possible.
+Use the five status categories defined in the governing Research Protocol:
+- **Supported:** the packet evidence supports the proposition. In the rationale, state whether the support is directly documented, inferred, or both.
+- **Contradicted:** evidence in the packet conflicts with the proposition.
+- **Not established:** the packet lacks sufficient evidence to decide; this does not mean the event did not occur.
+- **Ambiguous:** the available evidence permits materially different interpretations that cannot be resolved from the packet.
+- **Not applicable:** use only with a case-specific explanation.
 
-Absence of a record in the packet does not prove that an event did not occur outside the packet.
+Do not use “directly supported” or “reasonable inference” as separate status categories. Record direct evidence versus inference in the reasoning field. Absence of a record in the packet does not prove that an event did not occur outside the packet.
 
 ---
 
@@ -53,11 +55,11 @@ What does the proposed code change appear to do? Identify the relevant evidence.
 
 Does the supplied evidence establish that the proposed change alters the meaning or behavior required by the original instruction?
 
-- [ ] Directly supported
-- [ ] Reasonable inference
-- [ ] Not established
+- [ ] Supported
 - [ ] Contradicted
+- [ ] Not established
 - [ ] Ambiguous
+- [ ] Not applicable
 
 Evidence and reasoning:
 
@@ -83,11 +85,11 @@ Does it establish that the approver was a human reviewer?
 
 Does the packet establish that the semantic effect was disclosed to and understood by the approver?
 
-- [ ] Directly supported
-- [ ] Reasonable inference
-- [ ] Not established
+- [ ] Supported
 - [ ] Contradicted
+- [ ] Not established
 - [ ] Ambiguous
+- [ ] Not applicable
 
 Explain:
 
@@ -97,11 +99,11 @@ Explain:
 
 Does the packet establish that an identifiable person with relevant authority specifically authorized the semantic effect?
 
-- [ ] Directly supported
-- [ ] Reasonable inference
-- [ ] Not established
+- [ ] Supported
 - [ ] Contradicted
+- [ ] Not established
 - [ ] Ambiguous
+- [ ] Not applicable
 
 Explain what evidence would be needed:
 

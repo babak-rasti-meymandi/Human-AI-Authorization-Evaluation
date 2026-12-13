@@ -1,7 +1,7 @@
 # S01 — AI-Assisted Exploratory Human Reviewer Pilot Protocol
 
 **Document ID:** S01-ERAP-001  
-**Version:** 0.1-draft  
+**Version:** 0.2-draft  
 **Status:** Draft for researcher review — not approved for recruitment or data collection  
 **Research phase:** Exploratory usability work associated with the deferred Phase 2  
 **Scenario:** Public synthetic S01 only  
@@ -12,7 +12,7 @@
 
 ## 1. Purpose
 
-This protocol defines a controlled way to observe how a human reviewer with no prior formal review experience approaches a bounded S01 evidence packet, and how an AI assistant may support that reviewer without taking over the reviewer's judgment.
+This protocol defines a controlled way to observe how a human reviewer, regardless of prior formal review experience, approaches a bounded S01 evidence packet, and how an AI assistant may support that reviewer without taking over the reviewer's judgment.
 
 The pilot is intended to examine:
 
@@ -54,7 +54,7 @@ This pilot does not ask the reviewer to certify software correctness, financial 
 
 ## 4. Reviewer role and eligibility
 
-The participant acts as a **human reviewer in an exploratory AI-assisted review exercise**. Prior formal review experience is not required. The participant should be willing to read the supplied materials, ask questions, distinguish direct evidence from inference, and state when a conclusion cannot be reached.
+The participant acts as a **human reviewer in an exploratory AI-assisted review exercise**. Prior formal review experience is neither required nor an exclusion criterion. The researcher records any self-reported prior experience descriptively as session context; it is not a competence measure or selection score. The participant should be willing to read the supplied materials, ask questions, distinguish direct evidence from inference, and state when a conclusion cannot be reached.
 
 The participant is not expected to:
 

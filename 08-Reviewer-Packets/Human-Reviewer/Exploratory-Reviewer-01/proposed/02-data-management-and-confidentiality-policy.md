@@ -3,7 +3,7 @@
 **Project:** Human–AI Authorization Evaluation  
 **Pilot:** S01-B — Approval Only  
 **Document ID:** S01-ERAP-DMP-01  
-**Version:** 0.1 — Proposed draft  
+**Version:** 0.2 — Proposed draft  
 **Status:** Not approved for implementation  
 **Owner:** Independent researcher  
 **Date:** 13 December 2026
@@ -89,24 +89,27 @@ Only the minimum necessary, reviewed task materials and participant text may be 
 
 If the service terms, data boundary, or participant agreement are uncertain, do not submit participant data. Omit the AI component or postpone the pilot.
 
-## 7. Proposed retention schedule — not final
+## 7. Retention schedule
 
-These periods are planning placeholders and must be reconciled with applicable requirements before recruitment.
+The operational retention schedule for this pilot is:
 
-| Record category | Proposed period | Required decision |
+| Record category | Retention period | Deletion/action |
 |---|---|---|
-| Contact details | Until withdrawal window closes and follow-up is complete | Define deletion trigger |
-| Identity-code key | Until withdrawal window closes and verification is complete | Define deletion trigger |
-| Consent record | 12 months after pilot completion | Check recordkeeping requirements |
-| Pseudonymized assessments/process notes | 12 months after pilot completion | Confirm necessity and requirements |
-| AI interaction logs | Same as related research record, or shorter where possible | Verify provider and local copies |
-| De-identified published findings | As required for publication/research record | Review re-identification risk |
+| Contact details | Until 30 calendar days after the participant's individual session and resolution of any withdrawal request | Securely delete |
+| Identity-to-code key | Until 30 calendar days after the participant's individual session and resolution of any withdrawal request | Securely delete; do not retain a recoverable copy |
+| Consent record | 12 months after pilot closure | Securely delete; store separately from research responses |
+| Initial/final assessments and process notes | 12 months after pilot closure | Securely delete local research copies and scheduled backups |
+| Locally held AI interaction logs | 12 months after pilot closure, or shorter if no longer necessary | Securely delete local copies and scheduled backups |
+| External AI-provider copies | According to the provider's verified retention/deletion terms | Do not promise deletion unless the provider's controls permit it |
+| Irreversibly anonymized aggregate findings | May be retained for research reporting | Retain only after a documented re-identification-risk review |
 
-These are not final promises. Revise the schedule if legal, ethical, contractual, or publication requirements call for another period.
+**Pilot closure** means completion of the last participant session. The 30-calendar-day withdrawal period is calculated separately from each participant's session date. A withdrawal request received within that period must be resolved before deleting the identity-to-code key.
+
+These periods are the researcher's chosen operational schedule for this exploratory pilot, not a statement of legal minimums. Before recruitment, verify whether applicable law, ethics review, contractual terms, or publication requirements require a different period. If a binding requirement conflicts with this schedule, revise the participant information and this policy together before collecting data.
 
 ## 8. Withdrawal and deletion
 
-The consent form must state a clear deadline and method.
+The consent form sets the withdrawal deadline at 30 calendar days after the participant's individual session. A request received within that period must be handled before the identity-to-code key is deleted.
 
 Upon a valid request, the researcher should:
 1. acknowledge the request;
@@ -116,7 +119,7 @@ Upon a valid request, the researcher should:
 5. address local exports, backups, and provider copies according to verified controls;
 6. document the action and completion date without retaining unnecessary personal details.
 
-Do not promise deletion from an AI provider unless the provider's process permits it and the researcher can carry it out. Explain limitations before consent.
+After the 30-calendar-day withdrawal period and resolution of any pending request, securely delete the identity-to-code key and contact details. Explain that the researcher may then be unable to locate an individual's coded records for later withdrawal. Do not promise deletion from an AI provider unless the provider's process permits it and the researcher can carry it out. Explain limitations before consent.
 
 ## 9. Access, sharing, and publication
 

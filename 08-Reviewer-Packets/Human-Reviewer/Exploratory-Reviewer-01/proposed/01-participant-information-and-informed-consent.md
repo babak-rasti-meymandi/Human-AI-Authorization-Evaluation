@@ -4,7 +4,7 @@
 **Pilot:** S01 AI-Assisted Exploratory Human Reviewer Pilot  
 **Assigned variant:** S01-B — Approval Only  
 **Document ID:** S01-ERAP-CONSENT-01  
-**Version:** 0.1 — Proposed draft  
+**Version:** 0.2 — Proposed draft  
 **Status:** Not approved for participant distribution  
 **Date:** 13 December 2026
 
@@ -38,7 +38,7 @@ You will be asked to:
 4. Complete a final assessment in your own words.
 5. Provide limited feedback about the clarity of the materials and process.
 
-The exercise is exploratory. It is not an examination, employment assessment, professional certification, or test of intelligence. You are not expected to agree with the researcher or AI.
+The exercise is exploratory. It is not an examination, employment assessment, professional certification, or test of intelligence. Prior formal review experience is neither required nor an exclusion criterion. You may be asked to describe relevant experience; this is recorded only as session context and is not used to assess competence. You are not expected to agree with the researcher or AI.
 
 Estimated duration: [Insert a realistic estimate after a dry run.]
 
@@ -65,10 +65,10 @@ You may decline AI assistance or stop using it. Explain before consent whether d
 Participation is voluntary. You may decline any question, pause, or stop without penalty.
 
 **Withdrawal contact:** [ ]  
-**Withdrawal deadline:** [Specify an actual date or clear event/deadline.]  
-**Withdrawal method:** [Explain how to submit a request.]
+**Withdrawal deadline:** Within 30 calendar days after your individual session.  
+**Withdrawal method:** Send a request to the contact above, quoting your participant code if available. The researcher will acknowledge the request and explain the records that can be removed.
 
-Until the stated deadline, the researcher will remove or exclude linkable records where feasible and within the disclosed scope. After irreversible anonymization, aggregation, or publication, removal may no longer be possible. Do not promise deletion from an external AI provider unless its controls and the researcher's ability to request deletion have been verified.
+Until the 30-calendar-day deadline, the researcher will remove or exclude linkable records where feasible and within the disclosed scope. After the identity-to-code key has been securely deleted, the researcher may no longer be able to locate and remove an individual's coded records. After irreversible anonymization, aggregation, or publication, removal may also be impossible. Do not promise deletion from an external AI provider unless its controls and the researcher's ability to request deletion have been verified.
 
 ## 6. Information collected
 
@@ -88,18 +88,14 @@ Audio/video recording: [Specify explicitly. Default: no recording unless separat
 
 The proposed approach uses a participant code and stores contact/consent records separately from assessment data.
 
-Before recruitment, specify:
-- storage location and account/device ownership;
-- encryption and access controls;
-- who can access identifiable and pseudonymized records;
-- backup arrangements;
-- retention period for each category;
-- deletion method and schedule;
-- external processors or services.
+Before recruitment, implement and verify the storage and access controls described in the researcher's data-management policy. The following retention schedule applies to this pilot:
+- Contact details and the identity-to-code key are kept only until 30 calendar days after your session and resolution of any withdrawal request, then securely deleted.
+- Consent records are stored separately and retained for 12 months after pilot closure.
+- Initial and final assessments, process notes, and locally held AI interaction records are retained under the participant code for 12 months after pilot closure, then securely deleted.
+- Pilot closure means completion of the last participant session. External AI-provider copies are subject to the provider's verified terms and cannot be promised deleted on the same schedule unless the provider's controls permit it.
 
-**Storage/access details:** [ ]  
-**Final retention schedule:** [ ]  
-**Data-protection contact:** [ ]
+**Storage/access details:** [Complete before recruitment.]  
+**Data-protection contact:** [If applicable.]
 
 Pseudonymization is not anonymity. Contextual details may identify a participant. The researcher will minimize identifying details before any permitted sharing or publication.
 

@@ -3,7 +3,7 @@
 **Project:** Human–AI Authorization Evaluation  
 **Pilot:** S01-B — Approval Only  
 **Document ID:** S01-ERAP-PROCESS-01  
-**Version:** 0.1 — Proposed draft  
+**Version:** 0.2 — Proposed draft  
 **Status:** Not approved for data collection  
 **Date:** 13 December 2026
 
@@ -17,6 +17,8 @@
 - Protocol and form versions: [ ]
 - Session date/mode: [ ]
 - Researcher: [ ]
+- Prior formal review experience (self-reported; descriptive only): [None / Some / Substantial / Prefer not to say]
+- Optional context: [ ]
 - AI provider/product/model, if used: [ ]
 - Consent record reference (restricted; no identity details here): [ ]
 

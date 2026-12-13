@@ -2,7 +2,7 @@
 
 **Project:** Human–AI Authorization Evaluation  
 **Pilot:** S01-B — Approval Only  
-**Version:** 0.1 (13 December 2026)  
+**Version:** 0.2 (13 December 2026)  
 **Status:** Drafts only; not approved for participant distribution or data collection.
 
 ## Documents
