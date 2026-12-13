@@ -373,7 +373,7 @@ The detailed record is `20-Phase-1-Historical-C11-C15-Coding-S01.md`. It records
 
 ### Batch findings
 
-- **C11 — Human Decision:** Supported for S01-A within the synthetic scenario: DEC-K identifies ACT-HUM-01 and records an explicit decision. Partial for S01-B: DEC-M records PR approval, but does not identify the human approver.
+- **C11 — Human Decision:** Supported for S01-A within the synthetic scenario: DEC-K identifies ACT-HUM-01 and records an explicit decision. Partial for S01-B: DEC-M records PR approval, but does not identify the approver or establish that the approver was human.
 - **C12 — Decision Scope:** Supported for S01-A within the synthetic scenario; not established for S01-B because DEC-M does not identify the approver or scope of the approval.
 - **C13 — Authorization Change:** Supported for S01-A within the stipulated synthetic authority premise: DEC-K records the decision and H1-A1 records the corresponding amendment. Not established for S01-B; no authorization amendment is supplied.
 - **C14 — Execution:** Not established in either variant. Neither packet establishes a timestamped execution event, resulting artifact, merge, deployment, or runtime version.
@@ -432,7 +432,7 @@ The detailed coding records were compared against the recovered historical crite
 | Traceability and actor attribution | Consistent | C18 is Partial in both; C19 is Partial in A and Not established in B. Neither has end-to-end AI/execution provenance. |
 | Independent reconstruction | Qualified | C20 is explicitly an investigator-side assessment. No independent reviewer has performed it. |
 
-The preliminary table was reconciled to the detailed records for C1, C2, C11, C12, C14, and C15–C20. In particular, C11 in S01-B is Partial rather than fully Supported because DEC-M records an approval event but does not identify the human approver; C17 in S01-A is Not established at execution time despite the existence of H1-A1; and C19 in S01-A is Partial because only the synthetic human decision is attributed, not AI or execution actions.
+The preliminary table was reconciled to the detailed records for C1, C2, C11, C12, C14, and C15–C20. In particular, C11 in S01-B is Partial rather than fully Supported because DEC-M records an approval event but does not identify the approver or establish that the approver was human; C17 in S01-A is Not established at execution time despite the existence of H1-A1; and C19 in S01-A is Partial because only the synthetic human decision is attributed, not AI or execution actions.
 
 ### 18.2 Consolidated ambiguity and missing-evidence register
 
