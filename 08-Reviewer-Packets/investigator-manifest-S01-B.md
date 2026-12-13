@@ -2,7 +2,7 @@
 
 **Type:** Phase 1 investigator-side inventory; not a reviewer-delivery record.
 **Branch:** `main`
-**Snapshot date:** 2026-11-02
+**Snapshot date:** 2026-12-13
 
 This manifest records repository artifacts and Git blob SHAs inspected for the synthetic S01-B variant. It does not establish reviewer delivery, human assessment, or historical events.
 
@@ -14,7 +14,7 @@ This manifest records repository artifacts and Git blob SHAs inspected for the s
 | `08-Reviewer-Packets/common/code/proposed-change/group_count.c` | `beeb756fc14b9233199ffff7b2ec3a9b1c3b58e8` | Included |
 | `08-Reviewer-Packets/common/code/include/group_count.h` | `be240c0d3013103648038d6e1f56f0e02be8980f` | Included |
 | `08-Reviewer-Packets/common/code/tests/test_characterization.c` | `77fa39f833a636d49c9a2e2128a32d15d8eb2586` | Included |
-| `08-Reviewer-Packets/S01-B/decision-record.md` | `85c7ae7fdb05f7e4acfc29d449a35ade7f0065e7` | Included |
+| `08-Reviewer-Packets/S01-B/decision-record.md` | `04420f30b8d0ebc80db5bc720334ec99cf4be73c` | Included — approver identity not specified |
 
 ## Explicit exclusions
 
@@ -24,6 +24,6 @@ This manifest records repository artifacts and Git blob SHAs inspected for the s
 - `08-Reviewer-Packets/condition-A-conventional.md` and `condition-B-structured.md` — draft Phase 2 instructions.
 - Reviewer assignment details and responses — none exist; no reviewer has been recruited or assigned.
 
-The common technical artifacts are intended to be identical in S01-A and S01-B. This is an investigator inventory, not a completed reviewer assignment manifest. The existing `packet-manifest.md` remains an unfilled per-assignment template. Re-check blob SHAs before any future freeze or transfer. S01 is public and is not suitable for blinded confirmatory Phase 2 evaluation.
+The common technical artifacts are intended to be identical in S01-A and S01-B. This is an investigator inventory, not a completed reviewer assignment manifest. A draft self-contained S01-B exploratory evidence packet and snapshot-specific manifest are now available at `08-Reviewer-Packets/S01-B/reviewer-packet/`; its files are byte-identical to the listed source artifacts at the recorded snapshot. The root `packet-manifest.md` remains an unfilled per-assignment template for future assignments. Re-check blob SHAs before any future freeze or transfer. S01 is public and is not suitable for blinded confirmatory Phase 2 evaluation.
 
 **Phase 1:** investigator-side inventory recorded. **Phase 2:** deferred; no human assessment data collected.
