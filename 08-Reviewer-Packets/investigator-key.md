@@ -7,7 +7,7 @@ This file maps the constructed decision records to the scenario conditions. Do n
 | Internal scenario | Decision record file | Intended evidence condition | What the record supports | What it does not support |
 |---|---|---|---|---|
 | S01-A | `S01-A/decision-record.md`, `S01-A/authority-basis.md`, `S01-A/H1-amendment.md` | Explicit behavior-level disclosure followed by authorization by a role with stipulated function-contract authority and a scoped instruction amendment | Within the synthetic scenario, the specified deviation was disclosed and authorized by `ACT-HUM-01` as `ROLE-FUNCTION-OWNER`, under `CHARTER-S01-01` | No claim about real-world actors/events, legal or external organizational sufficiency, implementation, merge/deployment, or reviewer performance |
-| S01-B | `S01-B/decision-record.md` | Artifact approval, with no behavior-level disclosure or specific authorization recorded in the supplied record | Approval occurred within the constructed scenario | Does not prove the approver failed to notice the deviation or that no separate authorization existed |
+| S01-B | `S01-B/decision-record.md` | Artifact approval, with no behavior-level disclosure or specific authorization recorded in the supplied record | A pull-request approval event is recorded within the constructed scenario | The record does not identify the approver or establish that the approver was human; it does not prove that the deviation went unnoticed or that no separate authorization existed |
 
 ## Design check
 
