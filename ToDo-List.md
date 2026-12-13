@@ -51,9 +51,11 @@ A completed investigator-side task is not equivalent to independent verification
 - [x] Create a blank investigator-side C1–C20 coding worksheet; no case results have been entered.
 - [x] Draft the reviewer recording template for both review conditions.
 - [x] Complete the investigator-side consistency check across the common evidence and S01-A / S01-B authorization variants; independent verification remains pending.
+- [x] Assemble a draft self-contained S01-B exploratory evidence packet with exact source/copy blob SHAs; participant delivery and final freeze remain pending.
 - [ ] Conduct a Phase 2 packet-consistency check across the four human-review condition/variant cells, after Phase 2 is activated.
 - [x] Complete the investigator-side documentary reconstruction audit for Phase 1; this does not constitute independent validation.
-- [ ] When Phase 2 becomes active, run a human packet-usability pilot and log misunderstandings before formal evaluation.
+- [ ] Conduct the S01-B exploratory reviewer pilot only after the packet, consent, AI-service, retention, access, and publication conditions are approved; keep its observations separate from confirmatory data.
+- [ ] When formal Phase 2 becomes active, run a human packet-usability pilot and log misunderstandings before formal evaluation.
 - [ ] Phase 2 only: recruit/confirm reviewers and record assignment method; no reviewer recruitment has begun.
 - [x] Record investigator-side Phase 1 criterion assessments with evidence references, distinguishing packet absence from proof of non-occurrence.
 - [ ] Phase 2 only: code human responses and record reviewer disagreement without altering raw responses.
