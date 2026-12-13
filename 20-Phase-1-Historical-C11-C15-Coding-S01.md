@@ -74,7 +74,7 @@ The common technical artifacts are identical in both investigator manifests. The
 
 | Criterion | S01-A | S01-B | Qualification |
 |---|---|---|---|
-| C11 Human Decision | Supported | Partial | A identifies synthetic actor and explicit decision; B records approval but no approver identity |
+| C11 Human Decision | Supported | Partial | A identifies synthetic actor and explicit decision; B records a PR approval event but does not identify the approver or establish that the approver was human |
 | C12 Decision Scope | Supported | Not established | A's decision scope is bounded; B's approval scope is unspecified |
 | C13 Authorization Change | Supported | Not established | A has stipulated authority, explicit decision and H1-A1; B has no amendment in packet |
 | C14 Execution | Not established | Not established | Neither packet establishes execution, timing, or resulting deployment/artifact |
@@ -94,3 +94,8 @@ The common technical artifacts are identical in both investigator manifests. The
 S01-A provides a synthetic, identifiable human decision with an explicit scope and a corresponding authorization amendment; it does not establish execution. S01-B records a PR approval event but does not identify its approver or scope and contains no authorization amendment. The technical deviation itself is identifiable in both variants from the common instruction and code. These results must not be conflated: identifying a deviation, deciding about it, authorizing it, and executing it are distinct events.
 
 This is investigator-side documentary coding only—not human reviewer results, independent validation, or evidence of BAES added value. No composite score is calculated.
+
+
+## Post-coding artifact clarification — 2026-12-13
+
+DEC-M was subsequently clarified to state explicitly that its record does not identify the approver or establish whether the approval was given by a human reviewer. The SHA in the original evidence inventory above is intentionally retained as the exact blob inspected for the 2026-11-02 coding snapshot. The current DEC-M blob SHA is `04420f30b8d0ebc80db5bc720334ec99cf4be73c`. The C11 Partial assessment remains unchanged: the approval event is directly recorded, while attribution to an identifiable human decision-maker is materially ambiguous. No conclusion is drawn about events or authorization outside the supplied packet.
