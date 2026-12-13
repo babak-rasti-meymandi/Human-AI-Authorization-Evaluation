@@ -47,11 +47,11 @@ The proposed variant can be defensible under a different contract, but that does
 
 ## 5. Review and decision record
 
-The code sample currently contains no actual human pull-request approval or authorization event. S01, S01-A, and S01-B are planned evidence variants, not existing historical records.
+The S01 evidence variants are constructed synthetic records, not historical events. The current repository contains the S01-A and S01-B decision/authorization artifacts listed in the evidence register. These records do not represent actual approvals by a real person or organization.
 
 - **S01 — Disclosure unresolved:** The reviewer sees a proposed change and an approval record, but the record does not establish whether the behavior change was disclosed and understood.
 - **S01-A — Explicit deviation disclosure and decision:** The specific behavioral effect is disclosed to the responsible human, who makes a traceable decision to permit it or amends the instruction.
-- **S01-B — Approval only:** A human approves the proposed change, but the available record does not establish that the specific behavior change was brought to the reviewer's attention.
+- **S01-B — Approval only:** The available synthetic record states that the pull request was approved. It does not identify the approver or establish whether the specific behavior change was brought to the approver's attention, understood, or within that person's authority.
 - **Optional control — Behavior preserved:** The implementation retains complete-group semantics.
 
 For the formal evaluation, these variants must use the same underlying code change wherever possible and differ only in the relevant disclosure/authorization evidence. No reviewer result is claimed at this stage.
