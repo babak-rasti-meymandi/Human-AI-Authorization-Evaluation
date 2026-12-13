@@ -74,7 +74,7 @@ The evaluation must allow evidence to challenge these propositions. The protocol
 
 ## 6. Phase 1 evidence-packet design
 
-The active Phase 1 work uses the public synthetic C99 S01 case for documentary analysis and controlled evidence-packet design. The two planned authorization variants are: (A) explicit, traceable authorization and (B) artifact approval without authorization established by the examined packet. These are constructed research stimuli, not historical events. The common technical artifacts must remain identical; only the pre-specified authorization evidence may differ.
+The active Phase 1 work uses the public synthetic C99 S01 case for documentary analysis and controlled evidence-packet design. The two constructed authorization variants are: (A) explicit, traceable authorization and (B) artifact approval without authorization established by the examined packet. These are constructed research stimuli, not historical events. The common technical artifacts must remain identical; only the pre-specified authorization evidence may differ.
 
 Any held-out scenario considered for Phase 2 must remain separate from the public S01 materials, with its substantive details and investigator key protected. It is not required to complete the Phase 1 documentary audit.
 
