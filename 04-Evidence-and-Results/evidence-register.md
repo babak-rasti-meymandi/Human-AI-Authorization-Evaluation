@@ -14,7 +14,7 @@
 | T02 | `06-Code-Sample/tests/test_boundary.c` | Available | Boundary expectation for complete-group semantics | Investigator-side evidence; one boundary case is not a complete test suite |
 | R01 | `06-Code-Sample/RESULTS.md` | Available | Local compiler and observed test outcomes | Not an independent reviewer record |
 | DEC-K | `08-Reviewer-Packets/S01-A/decision-record.md` | Available — synthetic | Behavior-level disclosure, explicit decision by `ACT-HUM-01`, and ordered link to H1-A1 | No calendar timestamps; no implementation, PR, merge, deployment, or AI provenance |
-| DEC-M | `08-Reviewer-Packets/S01-B/decision-record.md` | Available — synthetic | PR approval is described in the constructed record | Does not establish behavior-level disclosure or specific authorization; does not prove no separate authorization existed |
+| DEC-M | `08-Reviewer-Packets/S01-B/decision-record.md` | Available — synthetic | The constructed record states that the pull request was approved | Does not identify the approver or establish that the approver was human, informed of the behavior-level deviation, or specifically authorized to accept it; does not prove no separate authorization existed |
 | RV-A | Conventional review record | Not collected | Would support Condition A analysis | No reviewer has participated |
 | RV-B | Structured review record | Not collected | Would support Condition B analysis | No reviewer has participated |
 
