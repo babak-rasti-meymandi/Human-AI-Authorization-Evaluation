@@ -1,7 +1,7 @@
 # Evidence Register — Initial Synthetic C Case
 
 **Status:** Initial artifacts recorded; formal human review evidence not collected  
-**Last updated:** 2026-11-02
+**Last updated:** 2026-12-13
 
 | ID | Artifact | Status | What it supports | Limits |
 |---|---|---|---|---|
