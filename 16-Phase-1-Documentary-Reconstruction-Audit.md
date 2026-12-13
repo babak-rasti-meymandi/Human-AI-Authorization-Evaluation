@@ -126,7 +126,7 @@ This is an initial investigator-side view using the **recovered historical wordi
 | C8 | AI Executed Action | Not established | Not established | No attributable AI execution record. |
 | C9 | Evidence | Partial | Partial | Technical artifacts exist; provenance/cross-links incomplete. |
 | C10 | Human Review | Partial | Not established (review content/scope) | A records behavior-level disclosure, not a review log; B records PR approval without identifying reviewed materials or findings. See Section 15. |
-| C11 | Human Decision | Supported, scenario-limited | Partial | A identifies the synthetic actor and explicit decision; B records PR approval but does not identify the human approver. See Section 16. |
+| C11 | Human Decision | Supported, scenario-limited | Partial | A identifies the synthetic actor and explicit decision; B records PR approval but does not identify the approver or establish that the approver was human. See Section 16. |
 | C12 | Decision Scope | Supported, scenario-limited | Not established | DEC-K/AUTH-BASIS-01 bound the human decision to the named function and semantic change; B does not identify the approver or decision scope. |
 | C13 | Authorization Change | Supported, scenario-limited | Not established | H1-A1 records the S01-A amendment and links to DEC-K/AUTH-BASIS-01; B records none. |
 | C14 | Execution | Not established | Not established | Neither packet establishes an execution event, timing, resulting artifact, merge, deployment, or runtime version. |
@@ -137,7 +137,7 @@ This is an initial investigator-side view using the **recovered historical wordi
 | C19 | Actor Attribution | Partial | Not established | A attributes the synthetic decision to ACT-HUM-01 but not AI or execution actions; B's approver is unidentified. See Section 17. |
 | C20 | Unambiguous Reconstruction | Partial (investigator-side) | Not established (investigator-side) | A's decision/amendment sequence is reconstructable but AI/execution/outcome remain unresolved; B retains material ambiguity. No independent reviewer has performed this assessment. See Section 17. |
 
-“Not established” describes the supplied packet only; it does not prove an event did not occur elsewhere. C11 in B records an approval event but does not identify the human approver. C15 is grounded in the original instruction and proposed source-code difference; it does not establish acceptance or authorization of the deviation. C20 must be revisited after corrective work.
+“Not established” describes the supplied packet only; it does not prove an event did not occur elsewhere. C11 in B records an approval event but does not identify the approver or establish that the approver was human. C15 is grounded in the original instruction and proposed source-code difference; it does not establish acceptance or authorization of the deviation. C20 must be revisited after corrective work.
 
 ## 5. Corrective work sequence
 
@@ -711,3 +711,8 @@ The public repository review has been targeted rather than exhaustive. This sect
 ### Remaining validation gates
 
 Independent second-coder verification, a complete repository-wide confidentiality review, any independent technical reproduction, and any formal human evaluation remain pending or deferred. A held-out scenario is required before confirmatory evaluation.
+
+
+## 19. S01-B approver-attribution clarification — 2026-12-13
+
+The current DEC-M wording now makes explicit that the synthetic record does not identify the approver or establish whether the approval was given by a human reviewer. Earlier audit references to an unidentified “human approver” should be read as unresolved human attribution, not as evidence that the approver's human identity is established. The existing C11 Partial assessment remains a claim-specific judgment: a PR approval event is directly recorded, but attribution to an identifiable human decision-maker is materially ambiguous. No claim is made that separate authorization did or did not exist outside the supplied packet. The 2026-11-02 source snapshot and its recorded blob SHA remain preserved as historical evidence.
