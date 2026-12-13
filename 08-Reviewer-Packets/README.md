@@ -24,6 +24,7 @@ This exercise would be exploratory only. It is not formal Phase 2 activation, in
 ## Planned structure
 
 - `common/`: identical technical artifacts for both authorization variants.
+- `S01-B/reviewer-packet/`: draft self-contained S01-B exploratory evidence packet and snapshot-specific manifest.
 - `condition-A-conventional.md`: conventional review instructions.
 - `condition-B-structured.md`: structured review instructions.
 - `investigator-key.md`: investigator-only mapping; never send to reviewers.
@@ -31,13 +32,12 @@ This exercise would be exploratory only. It is not formal Phase 2 activation, in
 
 ## Fairness requirements
 
-1. Keep technical evidence identical between S01-A and S01-B.
-2. Keep the common technical evidence identical; vary only the pre-specified variant-specific authorization/decision evidence bundle.
-3. For a given scenario variant, Conditions A and B receive the same underlying evidence.
-4. Record exact files and instructions supplied to each reviewer.
-5. Do not label a reviewer-facing variant as the correct answer.
-6. Do not treat constructed decision records as real events.
-7. Freeze the packet and protocol before formal scoring; log later changes.
+1. Keep common technical evidence identical; vary only the pre-specified variant-specific authorization/decision evidence bundle.
+2. For a given scenario variant, Conditions A and B receive the same underlying evidence.
+3. Record exact files and instructions supplied to each reviewer.
+4. Do not label a reviewer-facing variant as the correct answer.
+5. Do not treat constructed decision records as real events.
+6. Freeze the packet and protocol before formal scoring; log later changes.
 
 ## Current gate
 
