@@ -69,7 +69,7 @@ S01-A's synthetic record supports a bounded human decision, decision scope, auth
 ### S01-B
 
 - **R3:** C1, C2, C15.
-- **R2:** C7, C9, C10, C11, C18, C20.
+- **R2:** C7, C9, C10, C11, C18, C20. For C11, this is partial support from a recorded PR approval event; DEC-M does not identify the approver or establish that the approver was human.
 - **R1:** C12, C16.
 - **R0:** C3, C4, C5, C6, C8, C13, C14, C17, C19.
 
