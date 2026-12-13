@@ -12,8 +12,10 @@ Do not use the investigator-facing repository as a blinded packet. The current S
 
 - [S01 — AI-Assisted Exploratory Human Reviewer Pilot Protocol (English)](Human-Reviewer/Exploratory-Reviewer-01/AI-Assisted-Exploratory-Reviewer-Pilot-Protocol.md)
 - [S01 — AI 輔助探索性人工審查者試行方案（繁體中文，台灣）](Human-Reviewer/Exploratory-Reviewer-01/AI-Assisted-Exploratory-Reviewer-Pilot-Protocol.zh-TW.md)
+- [S01 — پروتکل پایلوت بازبین انسانی اکتشافی با کمک هوش مصنوعی (فارسی)](Human-Reviewer/Exploratory-Reviewer-01/AI-Assisted-Exploratory-Reviewer-Pilot-Protocol.fa.md)
+- [S01 — Протокол исследовательского пилота с ИИ (русский)](Human-Reviewer/Exploratory-Reviewer-01/AI-Assisted-Exploratory-Reviewer-Pilot-Protocol.ru.md)
 
-These are prospective, participant-neutral draft protocols for a possible exploratory usability exercise using the already-public S01 materials. No participant has been confirmed, recruited, consented, or assessed. The folder label is an administrative placeholder, not a statement that a named person has agreed to participate.
+These are prospective, participant-neutral draft protocols for an exploratory exercise using the already-public S01 materials. The selected pilot variant is S01-B (Approval Only); its draft self-contained evidence packet and exact-file manifest are available in [the S01-B reviewer packet](S01-B/reviewer-packet/README.md). No participant has been confirmed, recruited, consented, or assessed. The folder label is an administrative placeholder, not a statement that a named person has agreed to participate.
 
 The procedure preserves an unaided initial assessment, followed by AI-assisted examination and a final human assessment. Before any use, the researcher and prospective participant must explicitly agree on the purpose, AI-service use, data handling and retention, attribution, quotation, and publication boundaries. A participant may decline any public attribution. Do not submit private BAES material or non-public scenario content to an external AI service.
 
@@ -30,7 +32,7 @@ This exercise would be exploratory only. It is not formal Phase 2 activation, in
 ## Fairness requirements
 
 1. Keep technical evidence identical between S01-A and S01-B.
-2. Change only the decision/disclosure evidence necessary for the scenario.
+2. Keep the common technical evidence identical; vary only the pre-specified variant-specific authorization/decision evidence bundle.
 3. For a given scenario variant, Conditions A and B receive the same underlying evidence.
 4. Record exact files and instructions supplied to each reviewer.
 5. Do not label a reviewer-facing variant as the correct answer.
