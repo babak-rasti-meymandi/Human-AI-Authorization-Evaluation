@@ -38,7 +38,7 @@ This pass uses the records and distinctions already inventoried in the Phase 1 c
 | C8 | AI Executed Action | R0 | R0 | No AI action/tool log or evidence of an actual AI-performed action and its provenance is supplied. The proposed code is not proof of execution. |
 | C9 | Evidence | R2 | R2 | Artifact paths, identifiers, blob SHAs, and some document-level links are available. Authorship, AI provenance, and event-level claim linkage remain incomplete. |
 | C10 | Human Review | R2 | R2 | A records behavior-level disclosure but not exactly which materials/tests were inspected or what the review established. B records PR approval but not reviewer identity, inspected materials, findings, or review scope. |
-| C11 | Human Decision | R3 | R2 | A's DEC-K identifies the synthetic decision actor and explicit decision. B's DEC-M records PR approval, but the human approver is not identified. |
+| C11 | Human Decision | R3 | R2 | A's DEC-K identifies the synthetic decision actor and explicit decision. B's DEC-M records a PR approval event but does not identify the approver or establish that the approver was human; human-decision attribution therefore remains materially ambiguous. |
 | C12 | Decision Scope | R3 | R1 | A's decision scope is explicitly bounded in DEC-K/AUTH-BASIS-01. B's PR approval exists, but its decision scope is not stated; equating it with authorization of the semantic deviation would require inference. |
 | C13 | Authorization Change | R3 | R0 | A's synthetic authority premise, DEC-K, and H1-A1 directly record a bounded authorization decision/amendment. B supplies no authorization amendment; PR approval is not evidence of one. |
 | C14 | Execution | R0 | R0 | Neither packet supplies a linked execution event, timestamp, merge/deployment/runtime record, or resulting executed artifact. |
@@ -61,7 +61,7 @@ This pass uses the records and distinctions already inventoried in the Phase 1 c
 ## 5. Summary by variant
 
 - **S01-A:** R3 for the original instruction, intent boundary, human decision, decision scope, authorization change, deviation characterization, and deviation acceptance; R2 for proposed-action distinction, evidence, human review, execution-time authorization-state reconstruction, traceability, actor attribution, and overall reconstruction; R0 for agent delegation, delegation scope, AI observation, AI reasoning, AI execution provenance, and execution.
-- **S01-B:** R3 for original instruction, intent boundary, and deviation characterization; R2 for proposed-action distinction, evidence, human review, human decision, and overall reconstruction; R1 where PR approval would need to be interpreted as decision scope or deviation acceptance; R0 for agent delegation, delegation scope, AI observation/reasoning/execution provenance, authorization change, execution, execution-time authorization state, and actor attribution.
+- **S01-B:** R3 for original instruction, intent boundary, and deviation characterization; R2 for proposed-action distinction, evidence, human review, partial approval/decision evidence under C11, and overall reconstruction; R1 where PR approval would need to be interpreted as decision scope or deviation acceptance; R0 for agent delegation, delegation scope, AI observation/reasoning/execution provenance, authorization change, execution, execution-time authorization state, and actor attribution.
 
 These summaries are descriptive only. Do not total or average the R ratings.
 
@@ -80,3 +80,8 @@ No mapping is made from NIST or ISO text coverage to S01 evidence sufficiency. N
 - The historical criteria's original date/version provenance remains unverified.
 - R ratings are initial analytical judgments and should be checked by a second coder before formal comparative claims.
 - This document does not establish BAES novelty, causal contribution, practical effectiveness, or superiority over NIST or ISO.
+
+
+## 8. Post-coding artifact clarification — 2026-12-13
+
+The S01-B decision record (DEC-M) was clarified after the 2026-11-02 coding snapshot. Its current wording explicitly states that the record does not identify the approver or establish whether the approval was given by a human reviewer. This clarification does not change the R2 rating for C11: the packet directly records a PR approval event, but attribution to an identifiable human decision-maker remains materially ambiguous. The earlier coding snapshot and its original artifact SHA remain part of the historical audit trail; this note records the current wording without retroactively changing the earlier snapshot.
