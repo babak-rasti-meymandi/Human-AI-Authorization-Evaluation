@@ -30,7 +30,7 @@ A completed investigator-side task is not equivalent to independent verification
 - [~] Align and freeze the initial scenario wording and baseline instruction.
 - [x] Draft a repeatable reviewer recording sheet.
 - [ ] Decide whether a second reviewer can participate; do not imply independent review until it occurs.
-- [ ] Review and approve the draft pre-registration plan.
+- [ ] Decide whether a separate pre-registration plan is needed; the current public file is a planning summary only.
 - [ ] Record the protocol version and freeze date before formal evaluation.
 
 ## C. Scenario design
